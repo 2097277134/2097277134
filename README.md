@@ -28,16 +28,7 @@
 **常用库:**
 ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![PCL](https://img.shields.io/badge/-PCL-FF6F00?logo=pointcloudlibrary&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-
----
-
-## 📈 GitHub 统计数据
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=2097277134&show_icons=true&theme=dark&hide_title=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=2097277134&layout=compact&theme=dark&hide_border=true)
 
 ---
 
